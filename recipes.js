@@ -1,5 +1,138 @@
-// ข้อมูลจาก https://ro.gnjoy.in.th/item-gradereform/ (ดึงเมื่อ 2026-10-22, อัปเดต 2026-10-28: เพิ่ม LT ใหม่ 3 ชิ้น + Weapon/Armor Reform ทั้งหมด)
+// ข้อมูลจาก https://ro.gnjoy.in.th/item-gradereform/ (ดึงเมื่อ 2026-10-22, อัปเดต 2026-10-28: เพิ่ม LT ใหม่ 3 ชิ้น + Weapon/Armor Reform ทั้งหมด, อัปเดต 2026-12-12: เพิ่ม LT ใหม่ 8 ชิ้น ตามหน้า gnjoy 9/12/2026)
 window.RECIPES = [
+ {
+  "name": "Fluffy Powder Shield-LT [1]",
+  "img": "",
+  "base": "Fluffy Powder Shield [1]",
+  "baseImg": "",
+  "type": "Shield",
+  "recipes": [
+   { "grade": "Low", "refine": "+9", "effect": "-5", "mats": [
+    ["Fluffy Powder Shield [1]", 1],
+    ["Smoke Powder", 1000],
+    ["Blacksmith Blessing", 10],
+    ["Armor Enhancement Stone (High Grade)", 100],
+    ["Reform Stone", 2]
+   ] },
+   { "grade": "Medium", "refine": "+9", "effect": "-5", "mats": [
+    ["Fluffy Powder Shield [1]", 1],
+    ["Smoke Powder", 1000],
+    ["Blacksmith Blessing", 30],
+    ["Armor Enhancement Stone (Supreme Grade)", 100],
+    ["Reform Stone", 4]
+   ] }
+  ]
+ },
+ {
+  "name": "Ear of Abyss-LT [1]",
+  "img": "",
+  "base": "Ear of Abyss [1]",
+  "baseImg": "",
+  "type": "Headgear",
+  "recipes": [
+   { "grade": "High", "refine": "", "effect": "", "mats": [
+    ["Ear of Abyss [1]", 1],
+    ["Powerful Dimensional Essence", 40],
+    ["Blacksmith Blessing", 20],
+    ["Gold", 100],
+    ["Accessory Enhancement Stone (Supreme Grade)", 250],
+    ["Reform Stone", 4]
+   ] }
+  ]
+ },
+ {
+  "name": "Eye of Necromancer-LT [1]",
+  "img": "",
+  "base": "Eye of Necromancer [1]",
+  "baseImg": "",
+  "type": "Headgear",
+  "recipes": [
+   { "grade": "High", "refine": "", "effect": "", "mats": [
+    ["Eye of Necromancer [1]", 1],
+    ["Curse Eroded Crystal", 250],
+    ["Curse Eroded Gemstone", 250],
+    ["Accessory Enhancement Stone (Supreme Grade)", 100],
+    ["Necromancer Soul", 1],
+    ["Reform Stone", 4]
+   ] }
+  ]
+ },
+ {
+  "name": "Wishing Tree-LT [1]",
+  "img": "",
+  "base": "Wishing Tree [1]",
+  "baseImg": "",
+  "type": "Headgear",
+  "recipes": [
+   { "grade": "High", "refine": "", "effect": "", "mats": [
+    ["Wishing Tree [1]", 1],
+    ["Temporal Gemstone", 250],
+    ["Temporal Spell", 250],
+    ["Accessory Enhancement Stone (Supreme Grade)", 100],
+    ["Wishing Short Rope", 1],
+    ["Reform Stone", 4]
+   ] }
+  ]
+ },
+ {
+  "name": "Rasen Huuma’s Orb-LT [1]",
+  "img": "https://img.gnjoy.in.th/2026/11/09-15-50,%2025-11-26,%201530%201550%203%20Wedam26.jpg",
+  "base": "Rasen Huuma’s Orb [1]",
+  "baseImg": "https://img.gnjoy.in.th/2023/02/Rasen-Huumas-Orb-1111.jpg",
+  "type": "Accessory",
+  "recipes": [
+   { "grade": "High", "refine": "", "effect": "", "mats": [
+    ["Rasen Huuma’s Orb [1]", 1],
+    ["Pure Diamond", 100],
+    ["Broken Shuriken", 200],
+    ["Etel Dust", 200],
+    ["Accessory Enhancement Stone (High Grade)", 100],
+    ["Reform Stone", 6]
+   ] }
+  ]
+ },
+ {
+  "name": "Revolver Red Cape-LT [1]",
+  "img": "https://img.gnjoy.in.th/2026/11/09-16-02,%2025-11-26,%201630%201602%203%20Wedam26.jpg",
+  "base": "Revolver Red Cape [1]",
+  "baseImg": "https://img.gnjoy.in.th/2023/10/Revolver-Red-Cape-1.jpg",
+  "type": "Garment",
+  "recipes": [
+   { "grade": "Low", "refine": "+9", "effect": "-5", "mats": [
+    ["Revolver Red Cape [1]", 1],
+    ["Pure Diamond", 100],
+    ["Explosive Powder", 200],
+    ["Gun Powder", 200],
+    ["Armor Enhancement Stone (Medium Grade)", 100],
+    ["Reform Stone", 4]
+   ] },
+   { "grade": "Medium", "refine": "+9", "effect": "-1", "mats": [
+    ["Revolver Red Cape [1]", 1],
+    ["Pure Diamond", 100],
+    ["Explosive Powder", 200],
+    ["Gun Powder", 200],
+    ["Armor Enhancement Stone (High Grade)", 100],
+    ["Reform Stone", 6]
+   ] }
+  ]
+ },
+ {
+  "name": "Clown Smiling-LT [1]",
+  "img": "https://img.gnjoy.in.th/2026/11/07-03-03,%2011-11-26,%200330%200303%203%20Wedam26.jpg",
+  "base": "Clown Smiling [1]",
+  "baseImg": "https://img.gnjoy.in.th/2024/06/Clown-Smiling-1.jpg",
+  "type": "Headgear",
+  "recipes": [
+   { "grade": "High", "refine": "", "effect": "", "mats": [
+    ["Clown Smiling [1]", 1],
+    ["Deep-Layer Earth Specimen", 200],
+    ["Plain Rune", 200],
+    ["Armor Enhancement Stone (Supreme Grade)", 100],
+    ["Smiling Tear Drop", 1],
+    ["Reform Stone", 4]
+   ] }
+  ]
+ },
  {
   "name": "Scarlet Hero Manteau-LT [1]",
   "img": "https://img.gnjoy.in.th/2026/10/09-15-04,%2027-10-26,%201531%201504%202%20Tueam26.jpg",
@@ -897,6 +1030,31 @@ window.RECIPES = [
     ["Seagod Anger", 20],
     ["Zelunium", 1000],
     ["Flame Rune", 10],
+    ["Armor Enhancement Stone (Low Grade)", 250],
+    ["Reform Stone", 3]
+   ] }
+  ]
+ },
+ {
+  "name": "Astrea Manteau-LT [1]",
+  "img": "https://img.gnjoy.in.th/2024/10/Astraea-Manteau-LT-1.jpg",
+  "base": "Astrea Manteau [1]",
+  "baseImg": "",
+  "type": "Garment",
+  "recipes": [
+   { "grade": "Low", "refine": "+9", "effect": "-5", "mats": [
+    ["Astrea Manteau [1]", 1],
+    ["Gold", 20],
+    ["Zelunium", 500],
+    ["Ice Rune", 50],
+    ["Armor Enhancement Stone (Low Grade)", 250],
+    ["Reform Stone", 2]
+   ] },
+   { "grade": "Medium", "refine": "+9", "effect": "-1", "mats": [
+    ["Astrea Manteau [1]", 1],
+    ["Gold", 40],
+    ["Zelunium", 1000],
+    ["Ice Rune", 100],
     ["Armor Enhancement Stone (Low Grade)", 250],
     ["Reform Stone", 3]
    ] }
